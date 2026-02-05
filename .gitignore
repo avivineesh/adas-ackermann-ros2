@@ -1,0 +1,30 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ROS 2 / colcon
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Common build artifacts
+*.o
+*.so
+*.a
+*.out
+*.exe
+
+# Bags / data (optional)
+*.db3
+*.mcap
+
